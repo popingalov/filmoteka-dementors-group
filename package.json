@@ -5,8 +5,8 @@
   "main": "index.js",
   "homepage": "https://popingalov.github.io/filmoteka-dementors-group/",
   "scripts": {
-    "dev": "parcel src/*.html",
-    "build": "parcel build src/*.html --public-url /filmoteka-dementors-group/",
+    "dev": "node init && parcel src/*.html",
+    "build": "node init && parcel build src/*.html --public-url /filmoteka-dementors-group/",
     "deploy": "gh-pages -d dist",
     "predeploy": "npm run build"
   },
